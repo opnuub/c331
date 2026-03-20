@@ -1,0 +1,182 @@
+[
+  {
+    "question": "Which statement best captures the relationship between web fingerprinting and web tracking?",
+    "options": [
+      "Fingerprinting is one technique used for tracking, and tracking is one goal of fingerprinting.",
+      "Tracking is only possible with cookies, not fingerprinting.",
+      "Fingerprinting and tracking are unrelated because one is server-side and the other is client-side.",
+      "Tracking is a defense mechanism while fingerprinting is an attack."
+    ],
+    "correctOption": "Fingerprinting is one technique used for tracking, and tracking is one goal of fingerprinting.",
+    "explaination": "The 2019 answer notes say that web fingerprinting is one of the techniques used in web tracking, and that web tracking is one of the goals of web fingerprinting.",
+    "origin": "2019 Q1.a.i; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "Which of the following is a server-side fingerprinting feature collected directly from HTTP requests?",
+    "options": [
+      "User-Agent",
+      "Canvas rendering output",
+      "WebGL GPU fingerprint",
+      "Installed browser plugins discovered by JavaScript"
+    ],
+    "correctOption": "User-Agent",
+    "explaination": "The 2019 answer lists User-Agent, Accept-Language, Accept-Encoding, Content-Language, and Referer as server-side fingerprinting features.",
+    "origin": "2019 Q1.a.ii; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "Which of the following is a client-side fingerprinting feature gathered with JavaScript?",
+    "options": [
+      "Canvas rendering",
+      "TLS certificate chain",
+      "HTTP status code",
+      "Source IP address seen by the server"
+    ],
+    "correctOption": "Canvas rendering",
+    "explaination": "The 2019 answer explicitly lists canvas rendering, DOM properties, navigator properties, plugins, screen size, and WebGL info as JavaScript-side features.",
+    "origin": "2019 Q1.a.ii; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "What is the main security purpose of the HSTS header?",
+    "options": [
+      "It enforces HTTPS and helps prevent SSL stripping after the browser has seen the policy.",
+      "It allows any site to embed the page inside an iframe.",
+      "It exposes the certificate public key hash to JavaScript.",
+      "It disables cookies on all subdomains."
+    ],
+    "correctOption": "It enforces HTTPS and helps prevent SSL stripping after the browser has seen the policy.",
+    "explaination": "The 2019 answer says Strict-Transport-Security enforces HTTPS and prevents SSL warning override. The cheatsheet also notes the first connection is still special unless preload or similar protection is used.",
+    "origin": "2019 Q2.a.i + cheatsheet HSTS notes; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "Which condition is most important for an offline dictionary attack to be practical?",
+    "options": [
+      "The attacker has obtained password hashes or equivalent verifier data to test guesses against.",
+      "The victim forgot to enable JavaScript.",
+      "The site allows unlimited GET requests to the home page.",
+      "The server uses HTTP/2 instead of HTTP/1.1."
+    ],
+    "correctOption": "The attacker has obtained password hashes or equivalent verifier data to test guesses against.",
+    "explaination": "The 2019 answer describes an offline dictionary attack as cracking leaked hashed passwords by comparing them against many common password guesses.",
+    "origin": "2019 Q2.a.ii; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "Which is the clearest example of an attack against passwordless authentication from the answer key?",
+    "options": [
+      "Intercept the emailed login link or code and use it before it expires.",
+      "Force the user to accept a self-signed TLS certificate.",
+      "Trigger a browser cache refresh on the login page.",
+      "Make the user change their username twice."
+    ],
+    "correctOption": "Intercept the emailed login link or code and use it before it expires.",
+    "explaination": "The 2019 answer says one attack is to intercept the email containing the login link and use it quickly, before the link expires.",
+    "origin": "2019 Q2.a.ii; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "Which of the following is passive intelligence gathering against a web application?",
+    "options": [
+      "Study the source code without visiting the site.",
+      "Send random input and study the server response.",
+      "Query the DNS server with dig.",
+      "Scan open ports on the target host."
+    ],
+    "correctOption": "Study the source code without visiting the site.",
+    "explaination": "Both the 2018 and 2019 answer notes list studying source code without visiting the site as passive gathering, while scans and queries are active.",
+    "origin": "2018 Q2.a.i and 2019 Q3.a.i; based mainly on 2018/Answer.txt and 2019/Answer.txt"
+  },
+  {
+    "question": "Which of the following is active intelligence gathering against a web application?",
+    "options": [
+      "Send random information and study the services' reactions.",
+      "Read public social media posts about the company.",
+      "Study open-source code used by the target without touching the site.",
+      "Read the site's robots.txt from an archive mirror only."
+    ],
+    "correctOption": "Send random information and study the services' reactions.",
+    "explaination": "The student answers classify sending random information to the target and observing responses as active reconnaissance.",
+    "origin": "2018 Q2.a.i and 2019 Q3.a.i; based mainly on 2018/Answer.txt and 2019/Answer.txt"
+  },
+  {
+    "question": "When SQL injection is exploited successfully, which capability below is directly supported by the 2024 answer?",
+    "options": [
+      "Reading extra information from the SQL server that the user should not normally see.",
+      "Disabling JavaScript in the victim browser.",
+      "Forcing the browser to preload HSTS for unrelated domains.",
+      "Creating a new autonomous system announcement on the Internet."
+    ],
+    "correctOption": "Reading extra information from the SQL server that the user should not normally see.",
+    "explaination": "The 2024 answer highlights information disclosure, privilege elevation, tampering, and DoS as realistic SQLi capabilities.",
+    "origin": "2024 Q1.a.i; based mainly on 2024/Answer.txt"
+  },
+  {
+    "question": "Which source-code mitigation best matches the answer key for SQL injection?",
+    "options": [
+      "Use prepared or parameterized queries.",
+      "Base64-encode the username before storing it.",
+      "Disable CSS on the login page.",
+      "Move the database onto a different subnet only."
+    ],
+    "correctOption": "Use prepared or parameterized queries.",
+    "explaination": "The 2024 answer explicitly recommends prepared statements so user input is treated as data rather than part of the SQL command.",
+    "origin": "2024 Q1.a.ii; based mainly on 2024/Answer.txt"
+  },
+  {
+    "question": "Which source-code mitigation best matches the answer key for command injection?",
+    "options": [
+      "Escape shell arguments and tightly whitelist acceptable input.",
+      "Add a custom favicon to every page.",
+      "Store passwords in localStorage to avoid form posts.",
+      "Turn every POST request into a GET request."
+    ],
+    "correctOption": "Escape shell arguments and tightly whitelist acceptable input.",
+    "explaination": "The 2024 answer recommends escaping shell arguments with escapeshellarg() and also mentions blacklists or, better, whitelists for expected input.",
+    "origin": "2024 Q1.a.ii; based mainly on 2024/Answer.txt"
+  },
+  {
+    "question": "Which source-code mitigation best matches the answer key for remote file inclusion?",
+    "options": [
+      "Maintain a whitelist of acceptable filenames before including them.",
+      "Rely on browser autocomplete to reduce mistakes.",
+      "Set a shorter session timeout only.",
+      "Hide the login form with CSS until the user clicks twice."
+    ],
+    "correctOption": "Maintain a whitelist of acceptable filenames before including them.",
+    "explaination": "The 2024 answer shows an allowlist of acceptable filenames before include() is called.",
+    "origin": "2024 Q1.a.ii; based mainly on 2024/Answer.txt"
+  },
+  {
+    "question": "How does blocking third-party cookies push the tracking ecosystem, according to the 2024 answer notes?",
+    "options": [
+      "Toward more first-party data collection and more fingerprinting.",
+      "Toward abandoning advertising entirely.",
+      "Toward disabling all browser-side storage, including first-party cookies.",
+      "Toward eliminating server-side logging."
+    ],
+    "correctOption": "Toward more first-party data collection and more fingerprinting.",
+    "explaination": "The 2024 notes say reduced cross-site tracking pushes advertisers toward first-party data, server-side tracking, and more fingerprinting.",
+    "origin": "2024 Q2.a.i; based mainly on 2024/Answer.txt"
+  },
+  {
+    "question": "Which comparison between client-side and server-side fingerprinting is closest to the source material?",
+    "options": [
+      "Client-side is richer and more precise but easier to detect or block; server-side is less detailed but always available in requests.",
+      "Server-side always gives more entropy than client-side because it can read GPU state directly.",
+      "Client-side works even when JavaScript is disabled, while server-side stops working over HTTPS.",
+      "They are equally detailed and equally visible to the user."
+    ],
+    "correctOption": "Client-side is richer and more precise but easier to detect or block; server-side is less detailed but always available in requests.",
+    "explaination": "Both the 2019 and 2024 notes say JavaScript can gather more unique features, while server-side features are always available but easier to spoof and less detailed.",
+    "origin": "2019 Q1.a.ii and 2024 Q2.a.iii; based mainly on 2019/Answer.txt and 2024/Answer.txt"
+  },
+  {
+    "question": "Which disclosure model gives the affected party time to patch before the issue is publicly discussed?",
+    "options": [
+      "Responsible disclosure",
+      "Full disclosure",
+      "No disclosure",
+      "Broadcast disclosure"
+    ],
+    "correctOption": "Responsible disclosure",
+    "explaination": "The 2018 notes say responsible disclosure gives the affected party time to fix the issue before any public release.",
+    "origin": "2018 Q4.a.i; based mainly on 2018/Answer.txt"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "question": "On a modern Linux system, which file is the standard place for password hashes rather than plaintext passwords?",
+    "options": [
+      "/etc/shadow",
+      "/etc/hosts",
+      "/var/log/auth.log",
+      "/boot/grub/grub.cfg"
+    ],
+    "correctOption": "/etc/shadow",
+    "explaination": "The cheatsheet notes that Linux historically used /etc/passwd for plaintext passwords but now uses /etc/shadow for protected password data.",
+    "origin": "Cheatsheet 2024 authentication section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Why does adding a random salt to password hashing help defenders?",
+    "options": [
+      "It makes large precomputed rainbow tables far less useful across accounts.",
+      "It lets the server decrypt the password later without knowing the hash.",
+      "It guarantees users will choose stronger passwords.",
+      "It prevents every online brute-force attempt automatically."
+    ],
+    "correctOption": "It makes large precomputed rainbow tables far less useful across accounts.",
+    "explaination": "The cheatsheet says salts are random values added before hashing so attackers cannot cheaply reuse precomputed hash dictionaries at scale.",
+    "origin": "Cheatsheet 2024 authentication section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Which HTTP header lets a site control how much referrer information gets sent to other pages?",
+    "options": [
+      "Referrer-Policy",
+      "Strict-Transport-Security",
+      "X-Frame-Options",
+      "Upgrade-Insecure-Requests"
+    ],
+    "correctOption": "Referrer-Policy",
+    "explaination": "The cheatsheet explicitly calls out Referrer-Policy as the mechanism to control whether and how the Referrer header is sent.",
+    "origin": "Cheatsheet 2024 web security headers section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "What is the classic weakness of relying on HSTS alone, without preload or another first-visit protection?",
+    "options": [
+      "The very first connection can still be SSL stripped before the browser learns the policy.",
+      "It allows the browser to embed the page in any iframe.",
+      "It disables certificate validation for subdomains.",
+      "It only works on HTTP and not HTTPS."
+    ],
+    "correctOption": "The very first connection can still be SSL stripped before the browser learns the policy.",
+    "explaination": "The cheatsheet notes that HSTS must first be delivered over HTTPS, so the initial visit can still be vulnerable unless preload or a similar trust mechanism is already in place.",
+    "origin": "Cheatsheet 2024 HTTPS and HSTS section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "What is DNS tunneling primarily used for in attacker tradecraft?",
+    "options": [
+      "Sneaking command-and-control traffic or exfiltration through DNS queries and responses",
+      "Encrypting SQL queries inside TLS session tickets",
+      "Preventing browsers from sending cookies to third parties",
+      "Making UDP scans always return a SYN-ACK"
+    ],
+    "correctOption": "Sneaking command-and-control traffic or exfiltration through DNS queries and responses",
+    "explaination": "The cheatsheet describes DNS tunneling as a way to bypass HTTP restrictions by encoding data into DNS queries or responses under attacker-controlled domains.",
+    "origin": "Cheatsheet 2024 DNS abuse section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Which IP field is decreased at every hop and is exploited by traceroute?",
+    "options": [
+      "Time To Live",
+      "Sequence number",
+      "Window scale",
+      "Cipher suite"
+    ],
+    "correctOption": "Time To Live",
+    "explaination": "The cheatsheet explains that TTL is decremented on each hop until it reaches zero, at which point an ICMP error helps traceroute map the path.",
+    "origin": "Cheatsheet 2024 IP section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Why are UDP scans harder to interpret than basic TCP SYN scans?",
+    "options": [
+      "No response may mean open, filtered, or simply silently dropped, so results are ambiguous.",
+      "UDP always performs a TLS handshake first.",
+      "Routers refuse to forward UDP packets across subnets.",
+      "Every UDP port automatically rate-limits the scanner."
+    ],
+    "correctOption": "No response may mean open, filtered, or simply silently dropped, so results are ambiguous.",
+    "explaination": "The cheatsheet says UDP services are harder to scan because silence does not cleanly distinguish open from filtered states.",
+    "origin": "Cheatsheet 2024 UDP section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Which IPsec component is primarily responsible for confidentiality of packet payloads?",
+    "options": [
+      "ESP",
+      "AH",
+      "TTL",
+      "ARP"
+    ],
+    "correctOption": "ESP",
+    "explaination": "The cheatsheet contrasts AH with ESP and notes that ESP provides confidentiality of the payload, with optional authentication.",
+    "origin": "Cheatsheet 2024 IPsec section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "What attack advertises false Internet routes so the attacker can divert traffic and become a man-in-the-middle?",
+    "options": [
+      "BGP hijacking",
+      "Referrer stripping",
+      "Canvas fingerprinting",
+      "Session fixation"
+    ],
+    "correctOption": "BGP hijacking",
+    "explaination": "The cheatsheet describes BGP hijacking as malicious autonomous systems advertising false routes to divert or intercept traffic.",
+    "origin": "Cheatsheet 2024 routing section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "What does a domain generation algorithm (DGA) produce for malware operators?",
+    "options": [
+      "A pseudorandom sequence of candidate domain names for command-and-control",
+      "A list of browser CSP directives",
+      "A sequence of packet TTL values for traceroute",
+      "A hash chain for password storage"
+    ],
+    "correctOption": "A pseudorandom sequence of candidate domain names for command-and-control",
+    "explaination": "The cheatsheet says DGAs let malware generate many candidate domains so the attacker only needs to register some of them when needed.",
+    "origin": "Cheatsheet 2024 DNS abuse section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Which vulnerability lets an attacker influence a URL that the server then fetches on their behalf?",
+    "options": [
+      "Server-side request forgery",
+      "Cross-site framing",
+      "Password spraying",
+      "Certificate pinning"
+    ],
+    "correctOption": "Server-side request forgery",
+    "explaination": "The cheatsheet defines SSRF as the attacker controlling a parameter that becomes a URL fetched by the server.",
+    "origin": "Cheatsheet 2024 PHP and SSRF section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  },
+  {
+    "question": "Which coding pattern is the safer answer to remote file inclusion in PHP?",
+    "options": [
+      "Whitelist acceptable filenames before calling include or require",
+      "Base64-encode the requested filename and include it anyway",
+      "Trust any URL that starts with http",
+      "Only log suspicious filenames after they have been executed"
+    ],
+    "correctOption": "Whitelist acceptable filenames before calling include or require",
+    "explaination": "Both the cheatsheet and the 2024 answer stress allowlisting known-safe local filenames before include-style operations.",
+    "origin": "Cheatsheet 2024 PHP section + 2024 Q1.a.ii; based mainly on the cheatsheet and 2024/Answer.txt"
+  },
+  {
+    "question": "What do DoH and DoT mainly protect, according to the cheatsheet?",
+    "options": [
+      "The client-to-resolver channel, not the full DNS resolution path on their own",
+      "The browser DOM against XSS",
+      "The entire BGP routing system",
+      "The application against CSRF without server changes"
+    ],
+    "correctOption": "The client-to-resolver channel, not the full DNS resolution path on their own",
+    "explaination": "The cheatsheet contrasts DoH and DoT with DNSSEC: DoH and DoT protect the channel to the endpoint, while DNSSEC secures the resolution path differently.",
+    "origin": "Cheatsheet 2024 DNS privacy section; based mainly on [MilkSoc] Network & Web Security Cheatsheet (2024).pdf"
+  }
+]

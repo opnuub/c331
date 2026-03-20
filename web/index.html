@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C331 Quiz Loop</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="background-glow background-glow-a"></div>
+    <div class="background-glow background-glow-b"></div>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Network and Web Security</p>
+        <h1>C331 Quiz Loop</h1>
+        <p class="hero-copy">
+          Questions are loaded from the four category folders and the session only
+          finishes once every question has been answered correctly on its last two attempts.
+        </p>
+        <div class="hero-stats" id="heroStats">
+          <div class="stat-chip">
+            <span class="stat-label">Loaded</span>
+            <strong id="loadedCount">0</strong>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-label">Mastered</span>
+            <strong id="masteredCount">0</strong>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-label">Still Active</span>
+            <strong id="activeCount">0</strong>
+          </div>
+        </div>
+        <section class="category-filter panel" id="categoryFilterPanel">
+          <div class="category-filter-copy">
+            <div>
+              <p class="eyebrow category-eyebrow">Categories</p>
+              <h2>Filter the quiz loop</h2>
+            </div>
+            <p class="category-filter-note">
+              Multi-select is enabled. At least one category stays active, and the quiz only loops through the selected categories.
+            </p>
+          </div>
+          <div class="category-filter-grid" id="categoryFilterGrid"></div>
+        </section>
+      </header>
+
+      <section class="panel state-panel" id="loadingState">
+        <h2>Loading question banks</h2>
+        <p>Reading `theory`, `lab`, `attacktree-stride-style`, and `generated`.</p>
+      </section>
+
+      <section class="panel state-panel error-panel" id="errorState" hidden>
+        <h2>Could not load the quiz</h2>
+        <p id="errorMessage">Something went wrong while reading the question banks.</p>
+      </section>
+
+      <section class="panel quiz-panel" id="quizView" hidden>
+        <div class="quiz-meta">
+          <div>
+            <button class="category-pill-button" id="categoryPill" type="button">category</button>
+            <span class="pill muted" id="sourcePill">questions.json</span>
+          </div>
+          <div class="attempt-totals">
+            <span id="correctTally">Correct: 0</span>
+            <span id="wrongTally">Wrong: 0</span>
+          </div>
+        </div>
+
+        <div class="progress-block">
+          <div class="progress-copy">
+            <span id="progressLabel">Question progress</span>
+            <span id="masteryLabel">Needs two recent correct answers</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+        </div>
+
+        <article class="question-card">
+          <p class="question-origin" id="originText"></p>
+          <h2 class="question-text" id="questionText"></h2>
+          <div class="options-grid" id="optionsGrid"></div>
+        </article>
+
+        <section class="code-card" id="codeCard" hidden>
+          <div class="code-card-header">
+            <p class="code-card-title" id="codeTitle">Source excerpt</p>
+            <span class="pill muted" id="codeLanguage">text</span>
+          </div>
+          <pre class="code-scroll"><code id="codeSnippet"></code></pre>
+        </section>
+
+        <section class="feedback-card" id="feedbackCard" hidden>
+          <p class="feedback-heading" id="feedbackHeading"></p>
+          <p class="feedback-answer" id="feedbackAnswer"></p>
+          <p class="feedback-body" id="feedbackBody"></p>
+        </section>
+
+        <div class="next-row">
+          <button class="next-button" id="nextButton" hidden>Next</button>
+        </div>
+      </section>
+
+      <section class="panel state-panel done-panel" id="doneView" hidden>
+        <h2>Quiz complete</h2>
+        <p>
+          Every question now has two consecutive correct attempts in its recent history.
+        </p>
+        <button class="next-button" id="restartButton">Restart progress</button>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

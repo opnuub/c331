@@ -1,0 +1,110 @@
+[
+  {
+    "question": "Stealing another student's answers from Answerbook via SQL injection belongs to which STRIDE category?",
+    "options": [
+      "Information disclosure",
+      "Repudiation",
+      "Denial of service",
+      "Spoofing"
+    ],
+    "correctOption": "Information disclosure",
+    "explaination": "The 2020 student answer explicitly labels stealing another student's answers through SQL injection as Information disclosure.",
+    "origin": "2020 Q2.a.i; based mainly on 2020/Answer.txt"
+  },
+  {
+    "question": "Deleting another student's answers just before the deadline belongs to which STRIDE category?",
+    "options": [
+      "Tampering",
+      "Spoofing",
+      "Repudiation",
+      "Elevation of privilege"
+    ],
+    "correctOption": "Tampering",
+    "explaination": "The 2020 answer uses deletion of another student's answers as a textbook Tampering example.",
+    "origin": "2020 Q2.a.i; based mainly on 2020/Answer.txt"
+  },
+  {
+    "question": "Taking Answerbook down with a rented botnet during the exam belongs to which STRIDE category?",
+    "options": [
+      "Denial of service",
+      "Repudiation",
+      "Information disclosure",
+      "Elevation of privilege"
+    ],
+    "correctOption": "Denial of service",
+    "explaination": "The 2020 answer proposes a botnet-driven DDoS against Answerbook as the new Internet-era Denial of service threat.",
+    "origin": "2020 Q2.a.ii; based mainly on 2020/Answer.txt"
+  },
+  {
+    "question": "Using SQL injection to acquire admin logins and then install a backdoor belongs to which STRIDE category?",
+    "options": [
+      "Elevation of privilege",
+      "Repudiation",
+      "Spoofing",
+      "Information disclosure"
+    ],
+    "correctOption": "Elevation of privilege",
+    "explaination": "The 2019 answer says that using SQL injection to obtain admin logins and backdoor access is an Elevation of privilege threat.",
+    "origin": "2019 Q3.a.ii; based mainly on 2019/Answer.txt"
+  },
+  {
+    "question": "A malicious browser extension that injects ads or modifies a page without user consent belongs to which STRIDE category?",
+    "options": [
+      "Tampering",
+      "Spoofing",
+      "Information disclosure",
+      "Repudiation"
+    ],
+    "correctOption": "Tampering",
+    "explaination": "The 2018 notes say a browser extension that modifies page DOM contents without consent is a Tampering threat.",
+    "origin": "2018 Q2.a.ii; based mainly on 2018/Answer.txt"
+  },
+  {
+    "question": "In the 2022 attack tree for obtaining credit-card details, which option is one valid high-level route from the student answer?",
+    "options": [
+      "Gain access to the database",
+      "Deploy HSTS preload everywhere",
+      "Rotate web server logs",
+      "Tighten CSS selectors"
+    ],
+    "correctOption": "Gain access to the database",
+    "explaination": "The 2022 attack tree answer includes branches such as keylogging, gaining database access, and intercepting requests between user and site.",
+    "origin": "2022 Q1.a.i; based mainly on 2022/Answer.txt"
+  },
+  {
+    "question": "In the 2023 ransomware threat analysis, the victim pretending to have paid the ransom maps to which STRIDE category?",
+    "options": [
+      "Spoofing",
+      "Tampering",
+      "Repudiation",
+      "Information disclosure"
+    ],
+    "correctOption": "Spoofing",
+    "explaination": "The 2023 answer says the victim can spoof sending money to the attacker, making this a Spoofing threat to the malware's process.",
+    "origin": "2023 Q2.a.ii; based mainly on 2023/Answer.txt"
+  },
+  {
+    "question": "In the 2023 ransomware threat analysis, antivirus detecting and blocking the malware maps to which STRIDE category?",
+    "options": [
+      "Denial of service",
+      "Information disclosure",
+      "Spoofing",
+      "Repudiation"
+    ],
+    "correctOption": "Denial of service",
+    "explaination": "The 2023 answer explicitly labels operating-system detection of the ransomware as a Denial of service threat against the malware.",
+    "origin": "2023 Q2.a.ii; based mainly on 2023/Answer.txt"
+  },
+  {
+    "question": "In the 2023 ransomware attack tree, which step sits under the goal of receiving payment from the victim?",
+    "options": [
+      "Set up an anonymous payment channel such as a Bitcoin wallet",
+      "Enable browser autoplay for video ads",
+      "Rotate TLS certificates every five minutes",
+      "Publish the malware source code on a code hosting site"
+    ],
+    "correctOption": "Set up an anonymous payment channel such as a Bitcoin wallet",
+    "explaination": "The 2023 attack tree includes setting up an anonymous payment channel under the branch for receiving payment from the victim.",
+    "origin": "2023 Q2.a.i; based mainly on 2023/Answer.txt"
+  }
+]
